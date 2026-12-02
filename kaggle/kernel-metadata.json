@@ -1,0 +1,13 @@
+{
+  "id": "schlancer/hierarchical-agentic-robotics",
+  "title": "Hierarchical Agentic Robotics",
+  "code_file": "hierarchical_agentic_robotics.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

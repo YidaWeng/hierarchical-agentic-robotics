@@ -1,0 +1,20 @@
+[project]
+name = "hierarchical-agentic-robotics"
+version = "0.1.0"
+description = "A minimal, reproducible pattern for hierarchical robot control: a planner orchestrating specialist low-level policies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Yida Weng" }]
+dependencies = [
+    "numpy>=1.26",
+    "torch>=2.2",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "jupyter>=1.0",
+    "nbclient>=0.10",
+    "nbformat>=5.10",
+]

@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.Zone.Identifier
+.DS_Store
+.kaggle_stage/
+kaggle/*.ipynb
