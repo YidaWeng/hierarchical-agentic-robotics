@@ -67,7 +67,7 @@ The hierarchy reaches the same success rate on unseen combinations as on seen on
 
 ## Quickstart
 
-Open either notebook in Jupyter and run all cells. CPU is sufficient.
+Open either notebook in Jupyter and run all cells. CPU is sufficient. Phase 1 runs in seconds; Phase 2 trains a larger baseline and takes a few minutes.
 
 - `hierarchical_agentic_robotics.ipynb`
 - `02_compositional_agentic_robotics.ipynb`
