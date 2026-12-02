@@ -2,8 +2,6 @@
 
 A minimal, reproducible pattern for **hierarchical robot control**: a high-level planner decomposes a language instruction into skill calls, and specialist low-level policies execute them.
 
-[![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/schlancer/hierarchical-agentic-robotics)
-
 ![Example trajectories](results/trajectories.png)
 
 ## What this demonstrates
@@ -56,11 +54,11 @@ The flat baseline is trained on 600 full-task demonstrations. The hierarchy uses
 
 ## Quickstart
 
-### Kaggle
+### Run it
 
-Open the public notebook and run all cells. CPU is sufficient.
+Open `hierarchical_agentic_robotics.ipynb` in Jupyter and run all cells. CPU is sufficient.
 
-### Local
+Or execute it from the command line:
 
 ```bash
 uv venv
