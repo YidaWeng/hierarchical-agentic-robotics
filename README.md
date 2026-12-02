@@ -16,15 +16,15 @@ The notebook is self-contained and runs on CPU. It is designed as a starting poi
 
 ## Results
 
-Executed on CPU with PyTorch 2.15.0, 200 held-out episodes, paired seeds.
+Executed on CPU with PyTorch 2.15.0, 200 held-out episodes with paired seeds. Evaluation seeds 5000–5199 are disjoint from the training seeds.
 
 | Method | Success | 95% CI | Mean steps | Transitions | Params | Demos |
 |---|---:|---:|---:|---:|---:|---:|
-| Hierarchical | **99.5%** | 97.2–99.9% | 7.57 | 2,239 | 5,044 | 600 |
-| Flat BC | **100.0%** | 98.1–100.0% | 7.53 | 4,526 | 4,802 | 600 |
-| Reach-only (diagnostic) | 0.0% | 0.0–1.9% | 50.00 | 882 | 2,522 | 300 |
+| Hierarchical | **99.5%** | 97.2–99.9% | 7.79 | 2,239 | 5,044 | 600 |
+| Flat BC | **100.0%** | 98.1–100.0% | 7.69 | 4,526 | 4,802 | 600 |
+| Reach-only (diagnostic) | 0.5% | 0.1–2.8% | 49.78 | 882 | 2,522 | 300 |
 
-**Interpretation.** This task is intentionally easy, so both methods saturate. The hierarchical agent matches the flat baseline within confidence intervals while the flat baseline sees about twice as many environment transitions (full-task episodes are longer) with a similar parameter count. The reach-only diagnostic confirms that the skills are genuinely specialized: it grasps the object but never places it. The interesting test is compositional generalization, not this single-object task.
+**Interpretation.** This task is intentionally easy, so both methods saturate. The hierarchical agent matches the flat baseline within confidence intervals while the flat baseline sees about twice as many environment transitions (full-task episodes are longer) with a similar parameter count. The reach-only diagnostic confirms that the skills are genuinely specialized: it grasps the object but essentially never places it (0.5% success). The interesting test is compositional generalization, not this single-object task.
 
 ![Success rates](results/hier_vs_flat.png)
 
