@@ -1,6 +1,6 @@
 [project]
 name = "hierarchical-agentic-robotics"
-version = "0.2.0"
+version = "0.3.0"
 description = "A minimal, reproducible pattern for hierarchical robot control: a planner orchestrating specialist low-level policies."
 readme = "README.md"
 requires-python = ">=3.10"
