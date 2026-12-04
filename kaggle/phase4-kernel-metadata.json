@@ -1,0 +1,13 @@
+{
+  "id": "schlancer/horizon-scaling-hierarchical-robotics",
+  "title": "Horizon Scaling in Hierarchical Robotics",
+  "code_file": "04_horizon_scaling_agentic_robotics.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}
